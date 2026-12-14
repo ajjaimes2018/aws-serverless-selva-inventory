@@ -1,0 +1,13 @@
+{
+    "version": "2.0",
+    "routeKey": "POST /products",
+    "rawPath": "/products",
+    "requestContext": {
+        "http": {
+            "method": "POST",
+            "path": "/products"
+        }
+    },
+    "body": "{\"product_id\":\"SELVA-001\",\"product_name\":\"SELVA Half Tights\",\"category\":\"Running\",\"price\":85.00,\"stock_quantity\":100}",
+    "isBase64Encoded": false
+}
